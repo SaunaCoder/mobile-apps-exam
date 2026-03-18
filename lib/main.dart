@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Currency Converter',
-      theme: ThemeData.dark(), // ✅ тёмная тема
+      theme: ThemeData.dark(),
       home: const HomeScreen(),
     );
   }

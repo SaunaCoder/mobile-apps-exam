@@ -53,7 +53,7 @@ class _HomeScreenState extends State<HomeScreen> {
       setState(() {
         rate = model.rate;
       });
-      convert(); // ✅ авто-конвертация после обновления курса
+      convert();
     } catch (e) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Error fetching rate')),
@@ -156,14 +156,14 @@ class _HomeScreenState extends State<HomeScreen> {
                   labelText: 'Enter amount',
                 ),
                 textInputAction: TextInputAction.done,
-                onSubmitted: (_) => convert(), // ✅ авто-конвертация
+                onSubmitted: (_) => convert(),
               ),
 
               const SizedBox(height: 20),
 
               SizedBox(
                 width: double.infinity,
-                height: 60, // ✅ делаем такую же высоту, как поле ввода
+                height: 60,
                 child: ElevatedButton(
                   onPressed: convert,
                   child: const Text('Convert'),
